@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dbe7ef"/><stop offset="1" stop-color="#f7f7f4"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#sky)"/><rect y="520" width="1200" height="240" fill="#8c989e"/>
+<polygon points="440,760 760,760 690,520 510,520" fill="#253846"/><g fill="#fff"><rect x="588" y="545" width="24" height="72"/><rect x="588" y="652" width="24" height="90"/></g>
+<g transform="translate(600 350)" fill="#0A2540"><path d="M0,-110 L24,-25 L190,25 L190,45 L28,24 L55,110 L28,118 L0,54 L-28,118 L-55,110 L-28,24 L-190,45 L-190,25 L-24,-25 Z"/></g>
+<text x="55" y="85" font-family="Arial" font-size="38" font-weight="700" fill="#0A2540">OPERACIONES EN PISTA</text><text x="55" y="128" font-family="Arial" font-size="22" fill="#5d6b7a">Superficie operacional, aeronaves y control de riesgos</text>
+</svg>
